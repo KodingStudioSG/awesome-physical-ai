@@ -86,6 +86,7 @@ A good controls project should expose the dynamics you are controlling, the obje
 
 ## Robot Learning and Embodied AI
 
+- [BotsTest](https://botstest.com/) - Offers [learning roadmaps](https://botstest.com/roadmaps/) for collecting robot demonstrations, training imitation policies, and evaluating vision-language-action models.
 - [Hugging Face Robotics Course](https://huggingface.co/learn/robotics-course/en/unit0/1) - Free course connecting classical robotics with modern learning-based robotics and LeRobot.
 - [LeRobot](https://github.com/huggingface/lerobot) - Open-source toolkit for robot datasets, policies, training, and deployment on supported real robotic platforms.
 - [UC Berkeley CS 285](https://www2.eecs.berkeley.edu/Courses/CS285/) - Deep reinforcement learning, decision making, imitation learning, model-based RL, and control.
