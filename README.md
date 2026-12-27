@@ -90,6 +90,7 @@ Looking for work in this field? [PhysicalAI.jobs](https://www.physicalai.jobs/) 
 - [Applied Intuition](https://www.applied.co/) - Builds simulation, validation, and autonomy tooling for vehicles, robotics, and defense systems.
 - [NVIDIA Robotics](https://www.nvidia.com/en-us/industries/robotics/) - Develops accelerated computing, Isaac, Omniverse, and AI infrastructure for robotics and Physical AI.
 - [Parallel Domain](https://paralleldomain.com/) - Builds simulation and synthetic data tooling for autonomy and robotics development.
+- [rstream](https://rstream.io/physical-ai) - Connects robots to private inference services and operator consoles for adaptive video, telemetry and control commands.
 
 ## Learning Physical AI
 
